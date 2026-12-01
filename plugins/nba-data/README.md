@@ -18,7 +18,7 @@ Basketball analysis skills on DunkAPI: game previews, player and team research, 
 
 ## Data it sends
 
-The skills call the DunkAPI MCP server at `mcp.dunkapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your DunkAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your DunkAPI account; a free key at https://dunkapi.com/signup includes monthly credits.
+The skills call the DunkAPI MCP server at `mcp.dunkapi.com`. Each call sends the tool name and its inputs (teams, players, dates, seasons) with your DunkAPI API key, and returns data. Nothing from your files or conversation is sent beyond what a tool call needs. Calls use credits on your DunkAPI account; a free key at https://dunkapi.com/signup?utm_source=github&utm_medium=plugin-readme&utm_campaign=nba-data includes monthly credits.
 
 Privacy policy: https://dunkapi.com/privacy
 
