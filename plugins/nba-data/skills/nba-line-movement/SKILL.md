@@ -1,6 +1,6 @@
 ---
 name: nba-line-movement
-description: "Use when the user asks how an NBA, WNBA or college basketball spread, total or moneyline moved, in fan wording: 'how did the Lakers line move', 'did the total drop', 'opening vs closing line for Celtics Knicks', 'which book moved first', 'what are the alt spreads', 'did the spread shift after the injury news', 'line history for tonight'. Lays out snapshots by sportsbook, opening against closing, the size and direction of each move, whether books moved together or one drifted alone, and the alt-line ladder. Explains moves as information about the market and never says which side to take or what it means for a bet. Not for player prop movement (see nba-player-props-research), game previews (see nba-game-preview) or odds math in general (see odds-market-analysis)."
+description: "Use when the user asks how an NBA, WNBA or college basketball spread, total or moneyline moved, in fan wording: 'how did the Lakers line move', 'did the total drop', 'opening vs closing line for Celtics Knicks', 'which book moved first', 'what are the alt spreads', 'did the spread shift after the injury news', 'line history for tonight'. Lays out snapshots by sportsbook, opening against closing, the size and direction of each move, whether books moved together or one drifted alone, and the alt-line ladder. Explains moves as information about the market and never says which side to take or what it means for a bet. Not for player prop movement (see nba-player-props-research), game previews (see nba-game-preview) or odds math in general (see market-vs-model)."
 metadata:
   version: 2.2.0
   author: SportsDataHQ
@@ -11,7 +11,7 @@ metadata:
 How a game's spread, total and moneyline changed before tip-off, by sportsbook, and what the alternate-line ladders look like. Information about the market only. Basketball means the NBA unless the user names the WNBA (`wnba`), men's or women's college (`ncaam`, `ncaaw`) or the NBL (`nbl`); pass `league` on every call.
 
 ## Before you start
-- For anything across games, seasons or books, apply the sports-data-preflight checks first (ids from lookups, the season convention, one league, enough data).
+- For anything across games, seasons or books, apply the data checks in data-pipeline first (ids from lookups, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. Lines move all day; always call, never recall.
 - Snapshots are our pre-game captures: once a day, and hourly for games in the next four days. By default a capture identical to the one before it is dropped (the latest is always kept), so a long gap means the line did not move, not that data is missing. Pre-game only; nothing after tip-off.
 - `season` is the year the season ends (2027 = 2026-27). Alt-line coverage: the NBA, WNBA and men's college from 2023-24 (not women's college).

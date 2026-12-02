@@ -11,7 +11,7 @@ metadata:
 Pace sets how many possessions a game has; efficiency sets what each is worth. This skill lays the two teams side by side and says where each side's strength meets the other's weakness, from DunkAPI team stats.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server (`https://mcp.dunkapi.com/mcp`). Call them; never fill in a number from memory.
 - `season` is named by the year it ends (2025 = 2024-25); WNBA seasons are calendar years. Player ids from `search_players(name)` (1 cr); teams accept abbreviations.
 - `get_team_stats` returns pace, offensive, defensive and net rating per 100 possessions, the four factors (eFG%, turnover %, offensive rebound %, free throw rate) and three-point rate, computed from every box score, with `season_type` for regular season or postseason.

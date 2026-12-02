@@ -11,7 +11,7 @@ metadata:
 A one-page preview of a single Division I game from live DunkAPI calls. Men's games use `league: "ncaam"`, women's use `league: "ncaaw"`. Pass it on every call; the default is the NBA.
 
 ## Before you start
-- For anything across games, seasons or teams, apply the sports-data-preflight checks first (ids from lookups, the season convention, one league, enough data).
+- For anything across games, seasons or teams, apply the data checks in data-pipeline first (ids from lookups, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. Call them; never fill in a number from memory.
 - `season` is the year the season ends (2027 = 2026-27). Early in November a team has played two or three games, so say how few.
 - Teams accept abbreviations; `list_teams(league)` (1 cr) if unsure. Many schools share a mascot name or a city, so confirm the school from the `team` field before using an id.

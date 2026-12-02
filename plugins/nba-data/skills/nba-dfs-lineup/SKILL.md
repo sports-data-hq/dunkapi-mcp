@@ -11,7 +11,7 @@ metadata:
 NBA DFS is a cap puzzle where the edge is minutes. The market's median for each stat already prices the injury news and the matchup, so it is the projection input; the salary file comes from the user. This skill turns medians into points, finds cheap players whose minutes just rose, and builds lineups under the cap.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. `season` is the year the season ends (2026 = 2025-26). Player ids come from `search_players(name)` (1 cr).
 - Required from the user: the salary file (name, position, team, salary), the cap, the roster slots and the scoring. DraftKings classic is usually PG, SG, SF, PF, C, G, F, UTIL at 50,000; FanDuel differs. Confirm what the site uses.
 - Late scratches happen; the data is as of the last pull. Tell the user to recheck the injury list near tip-off.

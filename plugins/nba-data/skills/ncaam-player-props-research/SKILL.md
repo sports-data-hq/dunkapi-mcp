@@ -11,7 +11,7 @@ metadata:
 Prop lines are the market's estimate of a player's night. This skill lays them out for men's Division I basketball (`league: "ncaam"`) and checks them against what the player did, with minutes as the main context. It never recommends a side, a stake or a bet.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. Lines move all day; always call, never recall. Pass `league: "ncaam"` on every call.
 - Coverage: men's college prop lines start with the 2023-24 season and cover only the games the data holds; women's college basketball has no prop market. A smaller school's game may have no props at all; say "no prop lines for this game" and stop rather than borrowing another game.
 - `season` is the year the season ends (2027 = 2026-27). Player ids from `search_players(name, league)` (1 cr); many college players share names, so confirm school and class before using an id.

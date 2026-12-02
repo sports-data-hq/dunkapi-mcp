@@ -11,7 +11,7 @@ metadata:
 When a player sits, his minutes and shots go somewhere. The best evidence is what actually happened in the games he already missed this season. This skill builds that comparison.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. `season` is the year the season ends (2026 = 2025-26).
 - Player ids from `search_players(name)` (1 cr).
 

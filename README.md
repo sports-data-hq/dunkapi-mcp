@@ -45,7 +45,7 @@ It forwards to the hosted server with your key, so every tool and credit cost is
 
 ## Skills
 
-11 Claude skills for basketball ship in this repo, plus 13 analytics skills for models, backtests, calibration and comparing a model with the market. Every number in an answer comes from a live DunkAPI tool call, and odds are information only: no stakes, no picks.
+11 Claude skills for basketball ship in this repo, plus 10 analytics skills for models, backtests, calibration and comparing a model with the market. Every number in an answer comes from a live DunkAPI tool call, and odds are information only: no stakes, no picks.
 
 Claude Code:
 
@@ -71,7 +71,7 @@ Codex: `codex plugin marketplace add sports-data-hq/dunkapi-mcp`. Any agent that
 | `ncaam-game-preview` | One-page preview of a men's or women's college basketball game: Elo, pace and efficiency, four factors, venue and the market line |
 | `ncaam-player-props-research` | Men's college basketball prop lines by book, the player's record against his line with minutes, and movement |
 
-The analytics skills: `backtesting`, `data-pipeline`, `elo-engineering`, `feature-engineering`, `market-vs-model`, `model-building`, `odds-market-analysis`, `prediction-tracker`, `probability-calibration`, `season-pack-offline`, `sports-data-preflight`, `visualization`, `walk-forward-validation`.
+The analytics skills: `backtesting`, `data-pipeline`, `elo-engineering`, `feature-engineering`, `market-vs-model`, `model-building`, `prediction-tracker`, `probability-calibration`, `season-pack-offline`, `visualization`.
 
 Real answers on live data, with the credits each used: [example answers](https://github.com/sports-data-hq/sportsdatahq-skills/tree/main/docs/examples/nba).
 

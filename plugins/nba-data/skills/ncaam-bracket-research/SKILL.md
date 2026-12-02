@@ -13,7 +13,7 @@ Profiles of the teams in a tournament or bracket question: how strong each is, h
 This skill gives information about teams. It does not choose winners, fill in a bracket, rank "upset picks" or give pool strategy. If asked for those, say the tools show the evidence and offer the profile instead.
 
 ## Before you start
-- For anything across games, seasons or teams, apply the sports-data-preflight checks first (ids from lookups, the season convention, one league, enough data).
+- For anything across games, seasons or teams, apply the data checks in data-pipeline first (ids from lookups, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. Call them; never fill in a number from memory.
 - `season` is the year the season ends (2026 = 2025-26). The tournament is in the spring of that year; a question in November about "this March" means `season` is next calendar year and no games exist yet.
 - **Seeds and bracket positions are not in the data.** There is no seed, region or bracket tool. If the user gives seeds or a bracket, use them as given and label them "your bracket"; never state a seed from memory. Show rating rank, which the data does hold.

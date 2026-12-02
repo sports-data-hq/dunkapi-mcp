@@ -11,7 +11,7 @@ metadata:
 Fantasy basketball is mostly a volume game: more games, more minutes. Streaming picks are decided by games played that week, who is playing a back-to-back, whether the opponent is fast and porous, and whether a teammate's injury raised the candidate's minutes. This skill lays that out for the week and ranks the candidates the user names or the data surfaces.
 
 ## Before you start
-- For anything across games, seasons or players, apply the sports-data-preflight checks first (ids from search, the season convention, one league, enough data).
+- For anything across games, seasons or players, apply the data checks in data-pipeline first (ids from search, the season convention, one league, enough data).
 - Tools come from the DunkAPI MCP server. `season` is the year the season ends (2026 = 2025-26). Player ids come from `search_players(name)` (1 cr).
 - League category or points scoring comes from the user; if unstated, report per-game counting stats and say the ranking is not category-specific.
 - Who is available (roster percentage) and rest decisions are not in the data. Ask the user to paste the free-agent names; otherwise list who is trending and say availability is unchecked.
