@@ -1,5 +1,7 @@
 # DunkAPI: basketball skills
 
+Independent: SportsDataHQ and its sport brands (PuckAPI, DunkAPI, EndzoneAPI, FastballAPI, StrikerAPI, AcesAPI, BirdieAPI, FighterAPI, YorkerAPI) are not affiliated with or endorsed by the NHL, NBA, NFL, MLB, the NCAA or any other league, team or governing body. League and team names describe the data only.
+
 Basketball analysis skills on DunkAPI: game previews, player and team research, and the community's standard metrics, with every number pulled live from the DunkAPI MCP server.
 
 ## Skills
