@@ -12,7 +12,8 @@ Basketball analysis skills on DunkAPI: game previews, player and team research, 
 - `nba-pace-efficiency-matchup`: Use when the user asks about tempo or how two NBA or WNBA teams' styles match up, in fan or analyst wording.
 - `nba-player-props-research`: Use when the user asks about NBA or WNBA player prop lines or how a player did against his line, in fan or analyst wording.
 - `nba-shot-quality`: Use when the user wants to know how good a player's or team's shots are in the NBA or WNBA.
-- `ncaam-bracket-research`: Use when the user asks about the NCAA tournament, March Madness or a conference tournament field as information.
+- `nba-season-odds`: Use when the user asks about an NBA team's chances over the rest of the season, in fan or analyst wording.
+- `ncaam-bracket-research`: Use when the user asks about the college basketball tournament or a conference tournament field as information, men's or women's.
 - `ncaam-game-preview`: Use when the user wants a preview of one college basketball game, men's or women's (any university or school team, not the NBA).
 - `ncaam-player-props-research`: Use when the user asks about men's college basketball player prop lines or how a player did against his line.
 

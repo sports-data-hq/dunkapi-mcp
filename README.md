@@ -45,7 +45,7 @@ It forwards to the hosted server with your key, so every tool and credit cost is
 
 ## Skills
 
-11 Claude skills for basketball ship in this repo, plus 10 analytics skills for models, backtests, calibration and comparing a model with the market. Every number in an answer comes from a live DunkAPI tool call, and odds are information only: no stakes, no picks.
+12 Claude skills for basketball ship in this repo, plus 10 analytics skills for models, backtests, calibration and comparing a model with the market. Every number in an answer comes from a live DunkAPI tool call, and odds are information only: no stakes, no picks.
 
 Claude Code:
 
@@ -66,8 +66,9 @@ Codex: `codex plugin marketplace add sports-data-hq/dunkapi-mcp`. Any agent that
 | `nba-minutes-usage-redistribution` | Who benefits when a player sits: minutes, shots and usage per teammate with and without him |
 | `nba-pace-efficiency-matchup` | Two teams side by side on pace, offensive and defensive rating per 100 and the four factors |
 | `nba-player-props-research` | Prop lines by sportsbook, the player's record against his line, minutes context and movement |
+| `nba-season-odds` | Each NBA team's seed, play-in, playoff, title and draft lottery odds from our daily season simulation |
 | `nba-shot-quality` | Shot quality by zone: attempts, makes and expected points per shot against actual results |
-| `ncaam-bracket-research` | Team profiles for tournament and bracket questions: Elo rank, net rating, pace, four factors and the season path, with no picks |
+| `ncaam-bracket-research` | Before selection day, each team's chance of a tournament bid and of each seed line from our projected field; after it, team profiles from Elo, net rating, pace and four factors, with no picks |
 | `ncaam-game-preview` | One-page preview of a men's or women's college basketball game: Elo, pace and efficiency, four factors, venue and the market line |
 | `ncaam-player-props-research` | Men's college basketball prop lines by book, the player's record against his line with minutes, and movement |
 

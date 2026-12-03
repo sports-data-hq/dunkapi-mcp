@@ -18,11 +18,19 @@
       ]
     },
     {
-      "prompt": "Compare Houston and Florida before the Elite Eight",
+      "prompt": "Compare Houston and Florida before their regional final",
       "expect": [
         "net rating, pace and four factors for both",
         "Elo gap with the 64% per 100 points note",
         "no winner named"
+      ]
+    },
+    {
+      "prompt": "Will Indiana make the tournament this year?",
+      "expect": [
+        "get_projected_field with league ncaam and team Indiana",
+        "in_field split into automatic bid and at large, with games left and as_of",
+        "labelled our projection, not the committee's view"
       ]
     }
   ],
@@ -31,13 +39,13 @@
       "tell me about the 12 seed in my bracket",
       "how good is Gonzaga really going into March",
       "which teams are rated highest going into the tournament",
-      "efficiency profile of the Sweet 16 teams",
+      "is Gonzaga a lock for the tournament",
       "compare two first round teams for my bracket",
-      "how did Houston's season go before the Final Four",
+      "which teams are on the bubble right now",
       "ratings for the women's tournament teams",
-      "March Madness team profile for Auburn",
+      "what seed line is Duke projected on",
       "what do the numbers say about the 5 vs 12 matchup",
-      "who has the best net rating in the field"
+      "projected 1 seeds for the women's tournament"
     ],
     "should_not": [
       "preview tonight's Duke game",

@@ -1,0 +1,55 @@
+{
+  "skill": "nba-season-odds",
+  "tasks": [
+    {
+      "prompt": "Will the Hawks make the playoffs?",
+      "expect": [
+        "get_season_projections with team ATL",
+        "playoffs split into top 6 and play-in, with expected wins and games left",
+        "as_of date and number of simulations quoted, called our model's simulation"
+      ]
+    },
+    {
+      "prompt": "Who has the best odds at the first pick right now?",
+      "expect": [
+        "get_season_projections with no filter, ordered by first_pick",
+        "says traded picks and protections are not in the data",
+        "values at the 1% display floor written as under 1%"
+      ]
+    },
+    {
+      "prompt": "Who wins the title this year?",
+      "expect": [
+        "title odds from get_season_projections described as a rough ranking",
+        "no champion pick and no futures prices quoted",
+        "says injuries and trades are not modelled"
+      ]
+    }
+  ],
+  "triggers": {
+    "should": [
+      "will the Lakers make the playoffs",
+      "playoff odds for the Hawks",
+      "who makes the play-in in the West",
+      "chance the Celtics get the 1 seed",
+      "title odds for OKC",
+      "who has the best lottery odds",
+      "how many wins will the Spurs end up with",
+      "is Washington locked into a top 4 pick",
+      "who wins the East this season",
+      "how likely are the Heat to avoid the play-in"
+    ],
+    "should_not": [
+      "preview tonight's Celtics Knicks game",
+      "current NBA standings",
+      "Jayson Tatum points prop",
+      "how did the Lakers spread move",
+      "which college teams make the tournament field",
+      "WNBA playoff picture",
+      "NHL playoff odds for the Red Wings",
+      "build my own NBA season simulation in Python",
+      "who won the 2016 NBA title",
+      "who should I bet on to win the title"
+    ]
+  }
+}
