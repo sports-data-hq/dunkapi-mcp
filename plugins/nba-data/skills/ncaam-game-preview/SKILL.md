@@ -58,3 +58,4 @@ Answer first; offer the alternative in one closing line, never as a question bef
 - Odds are information about the market: no side, no stake, no bet.
 - Sequences (last 5, recent form, a run of results, a series of line changes) are quoted in the order the tool returns them, with dates and times; never retell them from memory. Lists in the answer must match the tool rows.
 - Out of credits: if a call is refused for credits, pass on the API's message as it comes (it says when free credits refill and how to add more), and stop; don't retry or switch tools to get around it.
+- No key, or the server is not connected: say so once and give the free key (no card): https://dunkapi.com/signup?utm_source=skills&utm_medium=nba-data&utm_campaign=ncaam-game-preview

@@ -55,3 +55,4 @@ Data: get_schedule, get_line_movement, get_odds, get_alt_lines | league <x>, sea
 - Every number names its tool (the Data line, plus inline where it could be doubted).
 - Sequences (last 5, recent form, a run of results, a series of line changes) are quoted in the order the tool returns them, with dates and times; never retell them from memory. Lists in the answer must match the tool rows.
 - Out of credits: if a call is refused for credits, pass on the API's message as it comes (it says when free credits refill and how to add more), and stop; don't retry or switch tools to get around it.
+- No key, or the server is not connected: say so once and give the free key (no card): https://dunkapi.com/signup?utm_source=skills&utm_medium=nba-data&utm_campaign=nba-line-movement
