@@ -8,6 +8,52 @@
 
 Website: https://dunkapi.com?utm_source=github&utm_medium=readme&utm_campaign=dunkapi-mcp · Docs: https://dunkapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=dunkapi-mcp · Get a key: https://dunkapi.com/signup?utm_source=github&utm_medium=readme&utm_campaign=dunkapi-mcp
 
+## First call in plain Python
+
+No package needed: standard library only. Set `DUNKAPI_API_KEY` to your key (free at https://dunkapi.com/signup) and run this. `get_standings` costs 2 credits.
+
+```python
+import json, os, urllib.request
+
+req = urllib.request.Request(
+    "https://mcp.dunkapi.com/v1/get_standings",
+    data=json.dumps({"season": 2026}).encode(),
+    headers={"x-api-key": os.environ["DUNKAPI_API_KEY"], "content-type": "application/json"},
+)
+with urllib.request.urlopen(req) as resp:
+    data = json.load(resp)["data"]
+    print("credits left:", resp.headers["x-credits-remaining"])
+rows = next(v for v in data.values() if isinstance(v, list))
+for row in rows[:5]:
+    print(row)
+```
+
+Every tool works the same way: POST https://mcp.dunkapi.com/v1/<tool>, JSON in, `{"data": ...}` out, with `X-Credits-Used` and `X-Credits-Remaining` headers.
+
+## DunkAPI at a glance
+
+- NBA data and odds API: NBA player props by sportsbook since 2023, plus play-by-play, shot locations and odds. REST and MCP.
+- 28 tools (27 on the free plan; get_prop_projections needs a paid plan). Each call costs 1 to 25 credits; the table below has every price.
+- Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
+- MCP server: https://mcp.dunkapi.com/mcp?key=YOUR_API_KEY (or the key in an `x-api-key` header; Claude and ChatGPT connect with a sign-in instead)
+- REST: POST https://mcp.dunkapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
+- Python: `pip install dunkapi`. JavaScript: `npm install dunkapi`
+- Play-by-play: Since 2003-04. Play-by-play for NBA games since 2003-04, with the location of every shot in it.
+- Sportsbook lines: 4 to 12 books.
+- Leagues: NBA, WNBA, college. The WNBA since 2006 and Division I men's (from 2013-14) and women's (from 2014-15) college basketball, on the same tools.
+
+| Credits | Tools |
+| --- | --- |
+| 1 | list_teams, search_players |
+| 2 | list_games, get_schedule, get_standings, get_injuries, get_ratings |
+| 5 | get_season_projections, get_projected_field, get_player_impact, get_game, get_player, get_player_games, get_leaders, get_team_stats, get_odds, get_game_probabilities |
+| 10 | get_plays, get_shot_chart, get_line_movement, get_player_props, get_prop_history, get_prop_movement, get_market_odds, get_alt_lines, get_prop_probabilities |
+| 25 | get_prop_projections (paid plans), get_prop_backtest |
+
+- get_odds: 5 credits a call, 10 for its bulk form (a whole day, card or league).
+- get_player_props: 10 credits a game before it starts and 20 once it has been played (accounts opened before October 30 2026 pay 10 for every game).
+- get_prop_history: 10 credits for every 25 games already played that a call covers, and at least 10 a call (accounts opened before November 1 2026 pay 10 a call).
+
 ```
 You:    "What was each sportsbook's closing spread for every Celtics home game in 2023-24?"
 Claude: [calls get_odds]
@@ -162,7 +208,9 @@ See [`examples/README.md`](examples/README.md) for details. Get a free key (500 
 - **Google Sheets:** `=SDHQ("dunkapi","list_teams")` fills a live table: https://sportsdatahq.com/sheets?utm_source=github&utm_medium=readme&utm_campaign=dunkapi-mcp
 - **REST:** `POST https://mcp.dunkapi.com/v1/<tool>` with an `x-api-key` header: https://dunkapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=dunkapi-mcp
 
-## Tools (24)
+## Tools (28)
+
+Every tool with its credit cost is in the table near the top of this README. The descriptions below cover most of them.
 
 | Tool | What it returns |
 |------|-----------------|
